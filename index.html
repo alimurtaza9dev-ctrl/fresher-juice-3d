@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRESHER JUICE CO. | Ultra Premium Mango Nectar</title>
+  <meta name="description" content="Fresher Juice Co. - 100% Pure Cold-Pressed Alphonso Mango Nectar. Zero added sugar, zero artificial preservatives. Delivered chilled across Pakistan.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow & Dynamic Noise -->
+  <div class="bg-glow"></div>
+  <div class="bg-noise"></div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-logo">FRESHER <span>JUICE CO.</span></div>
+    <div class="loader-bar-bg">
+      <div id="loaderBar" class="loader-bar-fill"></div>
+    </div>
+    <div id="loaderText" class="loader-text">Initializing 3D Liquid Engine (0%)</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="mainNav">
+    <a href="#" class="brand-logo">FRESHER <span>JUICE CO.</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#hero">360° View</a></li>
+      <li><a href="#variants">Variants</a></li>
+      <li><a href="#bundles">Packs & Pricing</a></li>
+      <li><a href="#process">Our Craft</a></li>
+      <li><a href="#nutrition">Nutrition</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="audioToggleBtn" class="btn-icon" title="Toggle Refreshing Audio Experience">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M11 5L6 9H2v6h4l5 4V5zM19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/>
+        </svg>
+      </button>
+
+      <button id="cartBtn" class="cart-btn">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span>Basket</span>
+        <span id="cartCount" class="cart-count">1</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH 360 CANVAS FRAME SEQUENCER -->
+  <div id="hero" class="hero-scroll-container">
+    <div class="hero-sticky">
+
+      <!-- Scroll / Drag Hint Pill -->
+      <div class="scroll-drag-hint">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M7 16l-4-4m0 0l4-4m-4 4h18M17 8l4 4m0 0l-4 4"/>
+        </svg>
+        <span>✨ Scroll or Drag Bottle to Explore 360° Animation & Audio</span>
+      </div>
+
+      <!-- Giant Typography Background -->
+      <div class="hero-bg-text">FRESHER</div>
+
+      <!-- Glow Circle Backdrop -->
+      <div class="hero-glow-circle"></div>
+
+      <!-- 250 Frame Bottle Canvas -->
+      <canvas id="bottleCanvas"></canvas>
+
+      <!-- Anti-Gravity Floating Slices & Leaves -->
+      <div class="floating-element float-mango-slice-1">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="url(#sliceGrad1)"/>
+          <path d="M20 50 Q50 20 80 50 Q50 80 20 50" fill="#fde047" opacity="0.6"/>
+          <defs>
+            <radialGradient id="sliceGrad1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 50) rotate(90) scale(45)">
+              <stop stop-color="#fbbf24"/>
+              <stop offset="1" stop-color="#ea580c"/>
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="floating-element float-mango-slice-2">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="15" width="70" height="70" rx="18" fill="url(#sliceGrad2)" transform="rotate(15 50 50)"/>
+          <defs>
+            <linearGradient id="sliceGrad2" x1="0" y1="0" x2="100" y2="100">
+              <stop stop-color="#f97316"/>
+              <stop offset="1" stop-color="#fbbf24"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="floating-element float-leaf-1">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 70 Q40 10 70 10 Q70 40 10 70 Z" fill="#15803d"/>
+          <path d="M10 70 Q40 40 70 10" stroke="#4ade80" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <div class="floating-element float-leaf-2">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M70 70 Q40 10 10 10 Q10 40 70 70 Z" fill="#166534"/>
+          <path d="M70 70 Q40 40 10 10" stroke="#86efac" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <!-- Floating Badges -->
+      <div class="badge-pill badge-top-left">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>1000ml Pure Mango Nectar</span>
+      </div>
+
+      <div class="badge-pill badge-bottom-right">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>Cold Chilled Express Pakistan</span>
+      </div>
+
+      <!-- Hero Front Content Overlay -->
+      <div class="hero-content-bottom">
+        <h1 class="hero-title">FRESHER MANGO NECTAR</h1>
+        <p class="hero-subtitle">100% Pure. Cold-Pressed. 1000ml Golden Nectar.</p>
+
+        <div class="price-row">
+          <span class="original-price">Rs. 550</span>
+          <span class="current-price">Rs. 450</span>
+          <span class="discount-tag">SAVE 18%</span>
+        </div>
+
+        <div class="cta-group">
+          <button class="btn-primary add-to-cart-trigger" data-pack="single" data-name="Fresher Mango Nectar (1000ml)" data-price="450">
+            ADD TO BASKET
+          </button>
+          <a href="#bundles" class="btn-secondary">
+            VIEW PACKS & SAVINGS
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECTION: FLAVOR VARIANT SELECTOR -->
+  <section id="variants" class="section-wrapper">
+    <div class="section-header">
+      <div class="section-subtitle">Premium Range</div>
+      <h2 class="section-title">EXPLORE OUR COLLECTION</h2>
+    </div>
+
+    <div class="flavor-tabs">
+      <button class="flavor-tab active" data-flavor="mango">🥭 Alphonso Mango Nectar</button>
+      <button class="flavor-tab" data-flavor="guava">🍈 Royal Pink Guava</button>
+      <button class="flavor-tab" data-flavor="orange">🍊 Valencia Cold-Pressed</button>
+      <button class="flavor-tab" data-flavor="peach">🍑 Golden Peach & Passion</button>
+    </div>
+
+    <div class="variant-preview-card">
+      <div class="variant-info">
+        <span class="variant-tag" id="variantTag">FLAGSHIP EDITION</span>
+        <h3 class="variant-name" id="variantName">Alphonso Mango Nectar (1000ml)</h3>
+        <p class="variant-desc" id="variantDesc">Crafted from sun-ripened, handpicked Alphonso mangoes. Rich, velvety, and packed with natural tropical goodness. No added sugar or artificial flavorings.</p>
+        
+        <div class="variant-stats">
+          <div class="v-stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Natural Fruit</span>
+          </div>
+          <div class="v-stat">
+            <span class="stat-num">0g</span>
+            <span class="stat-label">Added Sugar</span>
+          </div>
+          <div class="v-stat">
+            <span class="stat-num">1000ml</span>
+            <span class="stat-label">Family Size</span>
+          </div>
+        </div>
+
+        <button class="btn-primary add-to-cart-trigger" id="variantCtaBtn" data-pack="single" data-name="Fresher Mango Nectar (1000ml)" data-price="450">
+          ORDER THIS FLAVOR (Rs. 450)
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: PACK SELECTION & BUNDLES (PKR PRICING) -->
+  <section id="bundles" class="section-wrapper">
+    <div class="section-header">
+      <div class="section-subtitle">Family & Event Bundles</div>
+      <h2 class="section-title">CHOOSE YOUR PACK</h2>
+    </div>
+
+    <div class="bundles-grid">
+
+      <!-- Single Bottle 1000ml -->
+      <div class="bundle-card">
+        <h3 class="bundle-title">Single 1000ml Bottle</h3>
+        <p class="bundle-description">1 Litre of pure golden mango nectar. Ideal for daily breakfast and healthy refreshment.</p>
+        <div class="bundle-price-box">
+          <div class="bundle-price">Rs. 450</div>
+          <div class="bundle-unit-price">Rs. 450 / 1000ml bottle (Save Rs. 100)</div>
+        </div>
+        <ul class="bundle-features">
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            1000ml Pure Alphonso Nectar
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Zero Added Sugar or Preservatives
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Cold-Chain Delivery in Lahore, KHI, ISB
+          </li>
+        </ul>
+        <button class="btn-primary add-to-cart-trigger" data-pack="single" data-name="Fresher Mango Nectar (1000ml)" data-price="450" style="width: 100%;">
+          ADD SINGLE BOTTLE (Rs. 450)
+        </button>
+      </div>
+
+      <!-- 6-Pack Refresh Box (Most Popular) -->
+      <div class="bundle-card popular">
+        <div class="popular-badge">BEST SELLER</div>
+        <h3 class="bundle-title">6-Pack Family Box</h3>
+        <p class="bundle-description">6 Litres of cold-pressed perfection. Stock your home fridge with wholesome goodness.</p>
+        <div class="bundle-price-box">
+          <div class="bundle-price">Rs. 2,499</div>
+          <div class="bundle-unit-price">Rs. 416 / litre (Save Rs. 501)</div>
+        </div>
+        <ul class="bundle-features">
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            6 x 1000ml Cold-Pressed Bottles
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            FREE Chilled Express Shipping (Pakistan)
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Heavy-Duty Thermal Insulation Packaging
+          </li>
+        </ul>
+        <button class="btn-primary add-to-cart-trigger" data-pack="pack6" data-name="Fresher Mango 6-Pack Box (6L)" data-price="2499" style="width: 100%;">
+          ADD 6-PACK BOX (Rs. 2,499)
+        </button>
+      </div>
+
+      <!-- 12-Pack Value Case -->
+      <div class="bundle-card">
+        <h3 class="bundle-title">12-Pack Mega Case</h3>
+        <p class="bundle-description">12 Litres for events, parties, and large families. Maximum savings guaranteed.</p>
+        <div class="bundle-price-box">
+          <div class="bundle-price">Rs. 4,699</div>
+          <div class="bundle-unit-price">Rs. 391 / litre (Save Rs. 1,101)</div>
+        </div>
+        <ul class="bundle-features">
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            12 x 1000ml Cold-Pressed Bottles
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            FREE Express Chilled Delivery + Glass Pitcher
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Unmatched Value & Maximum Freshness
+          </li>
+        </ul>
+        <button class="btn-primary add-to-cart-trigger" data-pack="pack12" data-name="Fresher Mango 12-Pack Case (12L)" data-price="4699" style="width: 100%;">
+          ADD 12-PACK CASE (Rs. 4,699)
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION: COLD PRESSED PROCESS -->
+  <section id="process" class="section-wrapper">
+    <div class="section-header">
+      <div class="section-subtitle">How We Craft It</div>
+      <h2 class="section-title">THE COLD-PRESSED PROCESS</h2>
+    </div>
+
+    <div class="process-timeline">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Handpicked Fruit</h3>
+        <p class="step-desc">Sun-ripened, prime grade Alphonso mangoes selected carefully for optimum natural sugar and aroma.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Hydraulic Extraction</h3>
+        <p class="step-desc">Extracted gently under high hydraulic pressure without heat generation, protecting live enzymes and vitamins.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3 class="step-title">High Pressure Processing</h3>
+        <p class="step-desc">Pressurized at 5,000 Bar to eliminate pathogens while keeping the authentic fruit taste and nutrition 100% intact.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Chilled Cold-Chain</h3>
+        <p class="step-desc">Bottled at 4°C and delivered in temperature-controlled cold packs straight to your doorstep across Pakistan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: NUTRITION RADAR & GAUGE -->
+  <section id="nutrition" class="section-wrapper">
+    <div class="section-header">
+      <div class="section-subtitle">Health & Quality</div>
+      <h2 class="section-title">TASTE & NUTRITION RADAR</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-box">
+        <div class="feature-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3 class="feature-title">0% Added Sugar</h3>
+        <p class="feature-desc">Naturally sweet fruit sugar only. No sucrose, corn syrup, or artificial sweeteners added.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="feature-title">No Preservatives</h3>
+        <p class="feature-desc">Clean label pure fruit juice. No potassium sorbate, sodium benzoate, or artificial colors.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </div>
+        <h3 class="feature-title">Rich Immunity Boost</h3>
+        <p class="feature-desc">Natural source of Vitamin C, Vitamin A, Potassium, and active antioxidant carotenoids.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L5.595 15.12a2 2 0 00-1.77.382l-1.36 1.133a2 2 0 00-.735 1.533V20a2 2 0 002 2h16a2 2 0 002-2v-1.832a2 2 0 00-.735-1.533l-1.36-1.133z"/></svg>
+        </div>
+        <h3 class="feature-title">Authentic Pulp Texture</h3>
+        <p class="feature-desc">Thick, rich, and velvety mouthfeel that captures the true essence of real mangoes.</p>
+      </div>
+    </div>
+
+    <!-- Taste Meters -->
+    <div class="taste-meters">
+      <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; margin-bottom: 2rem; text-align: center;">Flavour Index & Sensory Gauge</h3>
+
+      <div class="meter-item">
+        <div class="meter-header">
+          <span>Natural Sweetness</span>
+          <span style="color: var(--golden-yellow);">96% (Natural Fruit Fructose)</span>
+        </div>
+        <div class="meter-track">
+          <div class="meter-fill" data-value="96%"></div>
+        </div>
+      </div>
+
+      <div class="meter-item">
+        <div class="meter-header">
+          <span>Pulp Density & Viscosity</span>
+          <span style="color: var(--golden-yellow);">90% (Thick & Pulpy)</span>
+        </div>
+        <div class="meter-track">
+          <div class="meter-fill" data-value="90%"></div>
+        </div>
+      </div>
+
+      <div class="meter-item">
+        <div class="meter-header">
+          <span>Aroma & Fragrance</span>
+          <span style="color: var(--golden-yellow);">94%</span>
+        </div>
+        <div class="meter-track">
+          <div class="meter-fill" data-value="94%"></div>
+        </div>
+      </div>
+
+      <div class="meter-item">
+        <div class="meter-header">
+          <span>Citric Balance</span>
+          <span style="color: var(--golden-yellow);">30%</span>
+        </div>
+        <div class="meter-track">
+          <div class="meter-fill" data-value="30%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: REVIEWS -->
+  <section id="reviews" class="section-wrapper">
+    <div class="section-header">
+      <div class="section-subtitle">Verified Customers</div>
+      <h2 class="section-title">WHAT MANGO LOVERS SAY</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">"Fresher Juice Co. has nailed the authentic taste of real Alphonso mangoes. Delivery in Lahore arrived cold in insulated packaging!"</p>
+        <div class="review-author">
+          <div class="author-avatar">HAM</div>
+          <div class="author-info">
+            <h4>Hamza Malik</h4>
+            <p>Verified Buyer • Lahore</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">"No added sugar makes a huge difference. You can taste pure fruit without that artificial chemical sweetness. Ordered the 6-pack twice!"</p>
+        <div class="review-author">
+          <div class="author-avatar">ZAI</div>
+          <div class="author-info">
+            <h4>Zainab Khan</h4>
+            <p>Verified Buyer • Karachi</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">"The 360-degree rotation website experience is super sleek, and the product quality matches 100%. Highly recommended!"</p>
+        <div class="review-author">
+          <div class="author-avatar">BIL</div>
+          <div class="author-info">
+            <h4>Bilal Ahmed</h4>
+            <p>Verified Buyer • Islamabad</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CART SLIDE-OVER DRAWER -->
+  <div id="cartDrawerOverlay" class="cart-drawer-overlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <div class="cart-title">YOUR BASKET</div>
+        <button id="closeCartBtn" class="btn-close">&times;</button>
+      </div>
+
+      <div id="cartBody" class="cart-body">
+        <!-- Dynamic Cart Items -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-promo">
+          <input type="text" id="promoInput" placeholder="Promo Code (e.g. FRESHER20)">
+          <button id="applyPromoBtn">APPLY</button>
+        </div>
+
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">Rs. 450</span>
+        </div>
+
+        <div class="cart-summary-row">
+          <span>Discount</span>
+          <span id="cartDiscount" style="color: var(--golden-yellow);">Rs. 0</span>
+        </div>
+
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cartTotal">Rs. 450</span>
+        </div>
+
+        <button id="checkoutBtn" class="btn-checkout">
+          PROCEED TO CHECKOUT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INSTANT CHECKOUT MODAL -->
+  <div id="checkoutModal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <svg width="36" height="36" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="modal-title">ORDER CONFIRMED!</h3>
+      <p class="modal-text">Thank you for choosing <strong>Fresher Juice Co.</strong> Your cold-pressed order is being packed in thermal insulation for express chilled delivery across Pakistan.</p>
+      
+      <div class="checkout-form-group">
+        <select id="citySelect" class="checkout-input">
+          <option value="Lahore">Delivery City: Lahore</option>
+          <option value="Karachi">Delivery City: Karachi</option>
+          <option value="Islamabad">Delivery City: Islamabad / Rawalpindi</option>
+          <option value="Faisalabad">Delivery City: Faisalabad</option>
+          <option value="Multan">Delivery City: Multan</option>
+          <option value="Peshawar">Delivery City: Peshawar</option>
+        </select>
+      </div>
+
+      <button id="closeModalBtn" class="btn-primary" style="width: 100%; margin-top: 1rem;">
+        CONTINUE SHOPPING
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">FRESHER <span>JUICE CO.</span></div>
+      <ul class="footer-links">
+        <li><a href="#hero">360° Experience</a></li>
+        <li><a href="#variants">Variants</a></li>
+        <li><a href="#bundles">Packs & Pricing</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#nutrition">Health Specs</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Fresher Juice Co. Pakistan. Premium 100% Cold-Pressed Juices & Nectars. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

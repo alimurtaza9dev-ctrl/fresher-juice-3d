@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Node / IDE
+node_modules/
+.vscode/
+.idea/
